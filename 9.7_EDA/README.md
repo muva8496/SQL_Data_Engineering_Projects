@@ -14,10 +14,10 @@ A SQL Project analyzing the data engineer job market using real world job postin
 
 If you only have a minute, review these:
 
-['9.72_top_demanded_skills'](9.7_EDA\9.72_top_demanded_skills.sql)- demand analysis with multi-table joins
-['9.74_top_paying_skills'](9.7_EDA/9.74_top_paying_skills.sql) -
+**['9.72_top_demanded_skills'](./9.72_top_demanded_skills.sql)**- demand analysis with multi-table joins
+**['9.74_top_paying_skills'](9.7_EDA/9.74_top_paying_skills.sql)** -
 salary analysis with aggregations
-['9.76_optimal_skills'](9.7_EDA/9.76_optimal_skills.sql) - combined demand/salary optimization query
+**['9.76_optimal_skills'](9.7_EDA/9.76_optimal_skills.sql)** - combined demand/salary optimization query
 
 ## Problem & Context
 
