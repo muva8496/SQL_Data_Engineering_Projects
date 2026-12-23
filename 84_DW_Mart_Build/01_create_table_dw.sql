@@ -1,0 +1,1 @@
+-- Step1: DW - Create start schema tables
